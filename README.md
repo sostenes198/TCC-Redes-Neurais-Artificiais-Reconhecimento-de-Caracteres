@@ -1,5 +1,7 @@
 **English** | [Português (Brasil)](README.pt-BR.md)
 
+<img src="docs/assets/banner.png" alt="Vowel recognition, 2013. A desktop neural network that reads hand-drawn vowels." width="100%">
+
 # Vowel recognition with a neural network
 
 ![License](https://img.shields.io/badge/license-MIT-green)

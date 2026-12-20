@@ -1,5 +1,7 @@
 **Português (Brasil)** | [English](README.md)
 
+<img src="docs/assets/banner.png" alt="Reconhecimento de vogais, 2013. Uma rede neural de desktop que lê vogais desenhadas à mão." width="100%">
+
 # Reconhecimento de vogais com rede neural
 
 ![License](https://img.shields.io/badge/license-MIT-green)
