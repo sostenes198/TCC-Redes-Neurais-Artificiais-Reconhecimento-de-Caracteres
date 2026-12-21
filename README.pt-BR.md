@@ -1,6 +1,6 @@
 **Português (Brasil)** | [English](README.md)
 
-<img src="docs/assets/banner.pt-BR.png" alt="Reconhecimento de vogais, 2013. Rede neural de desktop para vogais desenhadas à mão. Melhor validação: 70%." width="100%">
+<img src="docs/assets/banner.pt-BR.png" alt="Reconhecimento de vogais com rede neural. TCC, UEMG, C#, Encog. Aplicativo desktop que aprende vogais desenhadas à mão. Melhor validação publicada: 70%." width="100%">
 
 # Reconhecimento de vogais com rede neural
 

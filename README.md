@@ -1,6 +1,6 @@
 **English** | [Português (Brasil)](README.pt-BR.md)
 
-<img src="docs/assets/banner.png" alt="Vowel recognition, 2013. Desktop neural network for hand-drawn vowels. Best validation: 70%." width="100%">
+<img src="docs/assets/banner.png" alt="Vowel recognition with a neural network. Undergraduate thesis, UEMG, C#, Encog. Desktop app that learns hand-drawn vowels. Best published validation: 70%." width="100%">
 
 # Vowel recognition with a neural network
 
