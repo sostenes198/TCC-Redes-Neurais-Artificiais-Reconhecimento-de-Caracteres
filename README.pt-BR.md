@@ -1,13 +1,13 @@
 **Português (Brasil)** | [English](README.md)
 
-<img src="docs/assets/banner.pt-BR.png" alt="Reconhecimento de vogais com rede neural. TCC, UEMG, C#, Encog. Aplicativo desktop que aprende vogais desenhadas à mão. Melhor validação publicada: 70%." width="100%">
+<img src="docs/assets/banner.pt-BR.png" alt="Reconhecimento de vogais com rede neural. TCC, UEMG, 2017, C#, Encog. Aplicativo desktop que aprende vogais desenhadas à mão. Melhor validação publicada: 70%." width="100%">
 
 # Reconhecimento de vogais com rede neural
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.0-512BD4)
 
-Trabalho de conclusão do curso de Engenharia da Computação da Universidade do Estado de Minas Gerais (UEMG), campus Divinópolis. O aplicativo de desktop é de 2013. É trabalho acadêmico, não um sistema de produção.
+Trabalho de conclusão do curso de Engenharia da Computação da Universidade do Estado de Minas Gerais (UEMG), campus Divinópolis, apresentado em 2017. É trabalho acadêmico, não um sistema de produção.
 
 O programa aprende a separar as vogais A, E, I, O e U desenhadas com o mouse. O texto é o artigo [docs/artigo.pdf](docs/artigo.pdf). Os slides estão em [docs/apresentacao-tcc.pptx](docs/apresentacao-tcc.pptx).
 
@@ -72,4 +72,4 @@ tools                   Regenera esse gráfico
 
 ## Licença
 
-O código do aplicativo é [MIT](LICENSE) © 2013 Sóstenes Gonçalves de Souza. O artigo e os slides são o registro acadêmico do mesmo trabalho.
+O código do aplicativo é [MIT](LICENSE) © 2017 Sóstenes Gonçalves de Souza. O artigo e os slides são o registro acadêmico do mesmo trabalho.

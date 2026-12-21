@@ -1,13 +1,13 @@
 **English** | [Português (Brasil)](README.pt-BR.md)
 
-<img src="docs/assets/banner.png" alt="Vowel recognition with a neural network. Undergraduate thesis, UEMG, C#, Encog. Desktop app that learns hand-drawn vowels. Best published validation: 70%." width="100%">
+<img src="docs/assets/banner.png" alt="Vowel recognition with a neural network. Undergraduate thesis, UEMG, 2017, C#, Encog. Desktop app that learns hand-drawn vowels. Best published validation: 70%." width="100%">
 
 # Vowel recognition with a neural network
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![.NET](https://img.shields.io/badge/.NET%20Framework-4.0-512BD4)
 
-Undergraduate thesis project for the Computer Engineering degree at the Universidade do Estado de Minas Gerais (UEMG), Divinópolis campus. The desktop application is from 2013. It is academic work, not a production system.
+Undergraduate thesis project for the Computer Engineering degree at the Universidade do Estado de Minas Gerais (UEMG), Divinópolis campus, presented in 2017. It is academic work, not a production system.
 
 The program learns to tell the vowels A, E, I, O and U apart from letters drawn with the mouse. The write-up is the article [docs/artigo.pdf](docs/artigo.pdf). The slides are [docs/apresentacao-tcc.pptx](docs/apresentacao-tcc.pptx).
 
@@ -72,4 +72,4 @@ tools                   Regenerates that chart
 
 ## License
 
-The application code is [MIT](LICENSE) © 2013 Sóstenes Gonçalves de Souza. The article and the slides are the academic record of the same project.
+The application code is [MIT](LICENSE) © 2017 Sóstenes Gonçalves de Souza. The article and the slides are the academic record of the same project.
